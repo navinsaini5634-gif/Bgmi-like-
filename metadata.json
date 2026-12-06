@@ -1,0 +1,6 @@
+{
+  "name": "Battleground Zero",
+  "description": "A 3D tactical Battle Royale shooter inspired by BGMI with Erangel-style compounds, shrinking Blue Zone, scoped weapons, tactical AI squads, supply drops, and TPP/FPP combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
